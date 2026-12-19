@@ -1,0 +1,84 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Inter;font-weight:800;src:url(../fonts/Inter-ExtraBold.otf)}
+html,body{margin:0;background:#000}#stage{position:relative;overflow:hidden}canvas{display:block}
+.tag{position:absolute;font:800 13px Inter;color:#fff;background:rgba(11,15,24,.75);padding:3px 7px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-140%)}
+.dot{position:absolute;width:9px;height:9px;border-radius:50%;background:#FFC93C;border:2px solid #0B0F18;transform:translate(-50%,-50%)}
+.hd{position:absolute;left:18px;top:14px;font:800 20px Inter;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.hd small{display:block;font-size:13px;opacity:.85}
+.scale{position:absolute;left:24px;bottom:28px;font:800 13px Inter;color:#fff;text-shadow:0 1px 4px #000}
+.scale div{height:6px;background:#fff;border:2px solid #0B0F18;margin-bottom:4px}
+.compass{position:absolute;right:26px;top:18px;font:800 16px Inter;color:#fff;text-align:center;text-shadow:0 1px 4px #000}
+</style></head><body><div id="stage"><canvas id="c"></canvas></div>
+<script type="module">
+// ?view=map_top|aerial_sea|from_bay|from_lighthouse  &era=1805|1866|1997  &tags=1
+import * as THREE from '../vendor/three.module.js';
+import { makeRenderer } from '../src/world_base.js';
+import { createWorld } from '../src/world.js';
+
+const q = new URLSearchParams(location.search), view = q.get('view') || 'aerial_sea', era = +(q.get('era') || 1997), tags = q.get('tags') === '1';
+const W = +(q.get('w') || 540), H = +(q.get('h') || 960);
+const stage = document.getElementById('stage'); stage.style.width = W + 'px'; stage.style.height = H + 'px';
+const R = makeRenderer(W, H, document.getElementById('c'));
+const scene = new THREE.Scene();
+const t0 = performance.now();
+const world = await createWorld({ renderer: R, scene, era });
+window.buildMs = performance.now() - t0;
+const V = world.views[view];
+let cam;
+if (view === 'map_top') {
+  const hw = 1450, hh = hw * H / W;
+  cam = new THREE.OrthographicCamera(-hw, hw, hh, -hh, 10, 9000);
+  cam.position.set(V.target[0], 4000, V.target[2]); cam.up.set(0, 0, -1); cam.lookAt(V.target[0], 0, V.target[2]);
+  world.setFogScale(0); world.focusShadow(new THREE.Vector3(V.target[0], 0, V.target[2]), 1600);
+} else {
+  cam = new THREE.PerspectiveCamera(V.fov, W / H, 1, 16000);
+  cam.position.set(...V.pos); cam.lookAt(...V.target);
+  world.setFogScale(view === 'from_bay' ? 0.06 : 0.04);
+  world.focusShadow(new THREE.Vector3(...V.target), view === 'from_bay' ? 500 : 1100);
+}
+window.__scene = scene; window.__cam = () => cam; window.__world = world; window.__R = R;
+window.renderAt = (t) => { world.update(t, cam); R.render(scene, cam); };
+window.decorate = async () => {
+  if (!tags && view !== 'map_top') return;
+  const names = { quay: 'quay', town: 'town (Cocanada)', bay_center: 'bay_center', anchorage: 'anchorage', island_tip: 'island_tip', island_mid: 'Hope Island',
+    lighthouse: 'lighthouse (Vakalapudi)', channel_start: 'channel_start', channel_bend: 'channel_bend', open_sea: 'open_sea (Bay of Bengal)', delta: 'delta' };
+  for (const [k, v] of Object.entries(world.anchors)) {
+    const p = v.clone().project(cam); if (p.z > 1 || Math.abs(p.x) > 1.05 || Math.abs(p.y) > 1.05) continue;
+    const x = (p.x + 1) / 2 * W, y = (1 - p.y) / 2 * H, tx = Math.min(Math.max(x, 90), W - 90);
+    stage.insertAdjacentHTML('beforeend', `<div class="dot" style="left:${x}px;top:${y}px"></div><div class="tag" style="left:${tx}px;top:${y}px">${names[k] || k}</div>`);
+  }
+  if (view === 'map_top' && q.get('shots') === '1') {
+    const shots = await (await fetch('../data/shots.json')).json();
+    const P2 = (v) => { const p = new THREE.Vector3(...v).project(cam); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H]; };
+    const col = (e) => String(e).startsWith('1866') ? '#6FA8FF' : String(e).startsWith('1997') ? '#2FD18B' : '#FF9A3C';
+    let svg = `<svg style="position:absolute;inset:0" width="${W}" height="${H}"><defs>${['#FF9A3C', '#6FA8FF', '#2FD18B'].map((c, i) => `<marker id="m${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${c}"/></marker>`).join('')}</defs>`;
+    const mk = (c) => 'url(#m' + ['#FF9A3C', '#6FA8FF', '#2FD18B'].indexOf(c) + ')';
+    // section lines
+    const A = world.anchors;
+    for (const [name, a1, a2] of [['SECTION A (S13)', A.anchorage, A.quay], ['SECTION B (S19)', A.channel_bend, new THREE.Vector3(68, 0, -120)]]) {
+      const [x1, y1] = P2(a1.toArray()), [x2, y2] = P2(a2.toArray());
+      svg += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#fff" stroke-width="5" stroke-dasharray="14 8"/><text x="${(x1 + x2) / 2 + 10}" y="${(y1 + y2) / 2 - 10}" font-family="Inter" font-weight="800" font-size="17" fill="#fff" stroke="#0B0F18" stroke-width="4" paint-order="stroke">${name}</text>`;
+    }
+    const placed = [];
+    for (const sh of shots) {
+      if (sh.section) continue;
+      const c = col(sh.era), [x1, y1] = P2(sh.cam.from_), [x2, y2] = P2(sh.cam.to), [tx, ty] = P2(sh.cam.target_to);
+      svg += `<line x1="${x2}" y1="${y2}" x2="${tx}" y2="${ty}" stroke="${c}" stroke-width="1.5" stroke-dasharray="3 5" opacity=".8"/>`;
+      svg += Math.hypot(x2 - x1, y2 - y1) > 6 ? `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="4" marker-end="${mk(c)}"/>` : '';
+      svg += `<circle cx="${x1}" cy="${y1}" r="7" fill="${c}" stroke="#0B0F18" stroke-width="2"/>`;
+      let lx = Math.min(x1 + 10, W - 50), ly = y1 - 10; while (placed.some(([a, b]) => Math.abs(a - lx) < 44 && Math.abs(b - ly) < 20)) ly += 20; placed.push([lx, ly]);
+      svg += `<text x="${lx}" y="${ly}" font-family="Inter" font-weight="800" font-size="17" fill="#fff" stroke="#0B0F18" stroke-width="4" paint-order="stroke">${sh.id}</text>`;
+    }
+    svg += '</svg>';
+    stage.insertAdjacentHTML('beforeend', svg + `<div class="hd" style="top:60px;font-size:15px">● dot = camera start · arrow = move · dashed = look target<br><span style="color:#FF9A3C">■ 1805</span> &nbsp;<span style="color:#6FA8FF">■ 1866</span> &nbsp;<span style="color:#2FD18B">■ 1997</span></div>`);
+  }
+  if (view === 'map_top') {
+    const px500 = 500 / (cam.right - cam.left) * W;
+    stage.insertAdjacentHTML('beforeend', `<div class="hd">KAKINADA BAY · shared world<small>era ${era} · 1 world m = 10 real m · objects true size</small></div>
+      <div class="scale"><div style="width:${px500}px"></div>500 m world ≈ 5 km real</div><div class="compass">▲<br>N</div>`);
+  } else stage.insertAdjacentHTML('beforeend', `<div class="hd">${view} · ${era}</div>`);
+};
+await document.fonts.load('800 13px Inter');
+window.ready = true;
+</script></body></html>

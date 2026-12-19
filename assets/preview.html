@@ -1,0 +1,123 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Inter;font-weight:800;src:url(../fonts/Inter-ExtraBold.otf)}
+html,body{margin:0;background:#000}#stage{position:relative;overflow:hidden}canvas{display:block}
+.t{position:absolute;font:800 19px Inter;color:#2a2420;text-align:center;transform:translateX(-50%);letter-spacing:.04em;white-space:nowrap}
+.t small{display:block;font-size:13px;opacity:.65;letter-spacing:0}
+.h{position:absolute;left:24px;top:16px;font:800 28px Inter;color:#2a2420}
+.h small{display:block;font-size:15px;opacity:.65;margin-top:4px}
+.m{position:absolute;font:800 13px Inter;color:#2a2420;white-space:nowrap}
+</style></head><body><div id="stage"><canvas id="c"></canvas></div>
+<script type="module">
+// ?asset=ship|boat|lighthouse|fleet|scale
+import * as THREE from '../vendor/three.module.js';
+import { makeRenderer } from '../src/world_base.js';
+import { triCount } from './common.js';
+import { createSailingShip } from './ship.js';
+import { createCountryBoat } from './boat.js';
+import { createLighthouse } from './lighthouse.js';
+import { createAnchoredFleet } from './fleet.js';
+import { createCharacter } from '../src/characters.js';
+
+const q = new URLSearchParams(location.search), asset = q.get('asset') || 'ship';
+const W = +(q.get('w') || 1600), H = +(q.get('h') || 900);
+const stage = document.getElementById('stage'); stage.style.width = W + 'px'; stage.style.height = H + 'px';
+const R = makeRenderer(W, H, document.getElementById('c'));
+R.toneMappingExposure = 1.05;
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#E9E2D4');
+scene.add(new THREE.HemisphereLight('#FFF6E8', '#8A7A62', 1.15));
+const key = new THREE.DirectionalLight('#FFF1DC', 2.6); key.castShadow = true; key.shadow.radius = 3; key.shadow.bias = -0.0004; key.shadow.mapSize.set(4096, 4096); scene.add(key, key.target);
+const rim = new THREE.DirectionalLight('#CFE0FF', 1.1); scene.add(rim);
+const waterGround = ['ship', 'boat', 'fleet', 'scale'].includes(asset);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), new THREE.MeshStandardMaterial({ color: waterGround ? '#A9C2C4' : '#D9CFBC', roughness: 1 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+
+const label = (html, x, y, cls = 't') => stage.insertAdjacentHTML('beforeend', `<div class="${cls}" style="left:${x}px;top:${y}px">${html}</div>`);
+let items = [], title = '', note = '';
+const person = (type = 'boatman') => { const c = createCharacter(type); c.setPose('idle', 0.6); return c.root; };
+
+if (asset === 'ship') {
+  title = '1805 sailing ship · createSailingShip()'; note = 'hull 42 m (56 m with bowsprit) · mainmast 35 m above waterline · sails set';
+  items = [['FRONT (bow)', -Math.PI / 2], ['SIDE', 0], ['BACK (stern)', Math.PI / 2], ['3/4', -0.62]].map(([n, r]) => ({ n, r, make: () => createSailingShip({ era: 1805 }) }));
+} else if (asset === 'boat') {
+  title = 'Country cargo boat · createCountryBoat()'; note = '9 m × 2.5 m · rice sacks + cotton bales · oars · boatman for scale';
+  items = [['FRONT (bow)', -Math.PI / 2], ['SIDE', 0], ['BACK', Math.PI / 2], ['3/4 + boatman', -0.62]].map(([n, r], i) => ({ n, r, make: () => {
+    const g = new THREE.Group(); g.add(createCountryBoat({ era: 1805, cargo: 'mixed' }));
+    if (i === 3) { const p = person('boatman'); p.position.set(-3.2, 0.36, 0); p.rotation.y = Math.PI / 2 + 0.62; g.add(p); } return g; } }));
+} else if (asset === 'lighthouse') {
+  title = 'Vakalapudi Lighthouse · createLighthouse()'; note = '1866 lamp beacon 17.5 m (lit) · masonry tower (1878–79) 35.7 m · keeper for scale';
+  items = [['1866 BEACON · FRONT', 0, 'beacon'], ['1866 BEACON · 3/4', -0.7, 'beacon'], ['TOWER 1878–79 · FRONT', 0, 'tower'], ['TOWER · 3/4', -0.7, 'tower']].map(([n, r, k]) => ({ n, r, make: () => {
+    const g = new THREE.Group(); g.add(createLighthouse({ kind: k, era: 1866, lit: k === 'beacon' }));
+    const p = person('officer'); p.position.set(k === 'beacon' ? 3.6 : 6, k === 'beacon' ? 0.8 : 1.2, 4); g.add(p); return g; } }));
+} else if (asset === 'fleet') {
+  title = 'Anchored ships · createAnchoredFleet()'; note = 'same 1805 ship at scale 1.0 / 0.82 / 0.70 / 0.62 · sails furled · anchor cable at bow';
+  items = [['SCALE 1.0', -0.62, 1.0], ['SCALE 0.82', -0.62, 0.82], ['SCALE 0.70', -0.62, 0.7], ['SCALE 0.62', -0.62, 0.62]].map(([n, r, s]) => ({ n, r, make: () => createSailingShip({ era: 1805, scale: s, sails: 'furled' }) }));
+}
+
+const info = {};
+if (asset === 'scale') {
+  title = 'SCALE CHECK · all true size, one camera'; note = 'grid = 5 m · people 1.78 m';
+  const row = [
+    ['masonry tower', createLighthouse({ kind: 'tower', era: 1866, lit: false }), 0],
+    ['1866 beacon', createLighthouse({ kind: 'beacon', era: 1866, lit: false }), 0],
+    ['sailing ship', createSailingShip({ era: 1805 }), 0],
+    ['country boat', createCountryBoat({ era: 1805 }), 0],
+    ['officer', person('officer'), Math.PI / 2 - 0.3], ['boatman', person('boatman'), Math.PI / 2 - 0.3], ['engineer', person('engineer'), Math.PI / 2 - 0.3],
+  ];
+  let x = 0; const gap = { 'masonry tower': 16, '1866 beacon': 10, 'sailing ship': 34, 'country boat': 8, officer: 1.4, boatman: 1.4, engineer: 1.4 };
+  const pos = []; info.tris = {};
+  for (const [n, o, ry] of row) { info.tris[n] = triCount(o); const w = gap[n]; x += w; o.position.x = x; o.rotation.y = ry; scene.add(o); pos.push([n, x, o]); x += w + (n === 'country boat' ? 3 : 0); }
+  const span = x + 4, ww = span * 1.06, hh = ww * H / W;
+  const cam = new THREE.OrthographicCamera(-ww / 2, ww / 2, hh * 0.8, -hh * 0.2, 0.1, 1000);
+  cam.position.set(span / 2, 0, 200); cam.lookAt(span / 2, 0, 0);
+  // close-up inset: boat + three people, same scale ratio shown by the 5 m grid
+  const bx = pos.find(p => p[0] === 'country boat')[1], ex = pos.find(p => p[0] === 'engineer')[1];
+  const iw = (ex - bx) + 14, ih = iw * 0.42;
+  const cam2 = new THREE.OrthographicCamera(-iw / 2, iw / 2, ih * 0.78, -ih * 0.22, 0.1, 1000);
+  cam2.position.set((bx + ex) / 2 - 1, 0, 200); cam2.lookAt((bx + ex) / 2 - 1, 0, 0);
+  window.__inset = { cam2, rect: [W * 0.555, H * 0.085, W * 0.42, W * 0.42 * 0.42] };
+  // 5 m grid backdrop
+  const grid = new THREE.GridHelper(400, 80, '#9A8F7C', '#C9BFAD'); grid.rotation.x = Math.PI / 2; grid.position.set(0, 0, -30); scene.add(grid);
+  key.position.set(60, 90, 120); key.target.position.set(span / 2, 0, 0);
+  Object.assign(key.shadow.camera, { left: -120, right: 120, top: 60, bottom: -20, near: 1, far: 400 });
+  rim.position.set(-50, 40, -80);
+  window.renderAt = () => {
+    R.setScissorTest(false); R.setViewport(0, 0, W, H); R.render(scene, cam);
+    const [x, y, w, h] = window.__inset.rect; R.setScissorTest(true); R.setScissor(x, H - y - h, w, h); R.setViewport(x, H - y - h, w, h);
+    R.setClearColor('#F4EFE4'); R.clear(); R.render(scene, window.__inset.cam2); R.setScissorTest(false); R.setViewport(0, 0, W, H);
+  };
+  window.decorate = () => {
+    const [ix, iy, iw2, ih2] = window.__inset.rect;
+    stage.insertAdjacentHTML('beforeend', `<div style="position:absolute;left:${ix}px;top:${iy}px;width:${iw2}px;height:${ih2}px;border:3px solid #2a2420;box-sizing:border-box"></div>`);
+    label('INSET ×' + (ww / (window.__inset.cam2.right - window.__inset.cam2.left)).toFixed(1) + ' · 9 m boat + officer / boatman / engineer (1.78 m)', ix + 8, iy + 6, 'm');
+    for (const [n, x0, o] of pos) {
+      const b = new THREE.Box3().setFromObject(o), top = new THREE.Vector3(x0, Math.max(b.max.y, 2), 0).project(cam);
+      const sx = (top.x + 1) / 2 * W, sy = (1 - top.y) / 2 * H;
+      const txt = { 'country boat': 'country boat<br>9 m long', officer: '', boatman: '', engineer: '' }[n];
+      if (txt === '') continue;
+      label(txt || `${n}<br>${b.max.y.toFixed(1)} m tall`, sx - 20, sy - 36, 'm');
+    }
+    label(`${title}<small>${note}</small>`, 24, 16, 'h');
+  };
+} else {
+  const objs = items.map((it, i) => { const o = it.make(); o.rotation.y = it.r; scene.add(o); return o; });
+  const boxes = objs.map(o => new THREE.Box3().setFromObject(o));
+  const wMax = Math.max(...boxes.map(b => b.max.x - b.min.x)), hMax = Math.max(...boxes.map(b => b.max.y)), gap = wMax * 1.12;
+  objs.forEach((o, i) => { o.position.x = (i - (objs.length - 1) / 2) * gap; });
+  const vh = Math.max(hMax * 1.75, gap * objs.length * 1.04 * H / W), vw = vh * W / H;
+  const cam = new THREE.OrthographicCamera(-vw / 2, vw / 2, vh * 0.56, -vh * 0.44, 0.1, 5000);
+  const el = THREE.MathUtils.degToRad(14), cy = hMax * 0.42;
+  cam.position.set(0, cy + 1000 * Math.sin(el), 1000 * Math.cos(el)); cam.lookAt(0, cy, 0);
+  key.position.set(vw * 0.5, vw * 0.8, vw); Object.assign(key.shadow.camera, { left: -vw, right: vw, top: vw, bottom: -vw, near: 1, far: vw * 4 });
+  rim.position.set(-vw, vw * .5, -vw);
+  info.tris = triCount(objs[0]) - objs[0].children.filter(c => c.name.startsWith('char_')).reduce((a, c) => a + triCount(c), 0);
+  window.renderAt = () => R.render(scene, cam);
+  window.decorate = () => {
+    objs.forEach((o, i) => { const v = new THREE.Vector3(o.position.x, 0, 0).project(cam); label(items[i].n, (v.x + 1) / 2 * W, H - 58); });
+    label(`${title}<small>${note} · ${info.tris.toLocaleString()} triangles each</small>`, 24, 16, 'h');
+  };
+}
+window.info = info;
+await document.fonts.load('800 13px Inter');
+window.ready = true;
+</script></body></html>

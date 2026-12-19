@@ -1,0 +1,1219 @@
+{
+ "source": "voice.wav",
+ "duration": 77.39,
+ "fps": 30,
+ "frames": 2322,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 6.02,
+   "duration": 6.02,
+   "text": "Bay of Bengal lo pedda ships coastal ki raaleni time lo, oka sand island mottam port ni kaapadindi!",
+   "phrases": [
+    {
+     "text": "Bay of Bengal lo",
+     "start": 0.0,
+     "end": 0.86
+    },
+    {
+     "text": "pedda ships coastal ki",
+     "start": 0.86,
+     "end": 1.9
+    },
+    {
+     "text": "raaleni time lo,",
+     "start": 1.9,
+     "end": 3.04
+    },
+    {
+     "text": "oka sand island",
+     "start": 3.5,
+     "end": 4.43
+    },
+    {
+     "text": "mottam port ni kaapadindi!",
+     "start": 4.43,
+     "end": 6.02
+    }
+   ],
+   "words": [
+    {
+     "w": "Bay",
+     "s": 0.0,
+     "e": 0.16
+    },
+    {
+     "w": "of",
+     "s": 0.17,
+     "e": 0.33
+    },
+    {
+     "w": "Bengal",
+     "s": 0.35,
+     "e": 0.66
+    },
+    {
+     "w": "lo",
+     "s": 0.69,
+     "e": 0.85
+    },
+    {
+     "w": "pedda",
+     "s": 0.86,
+     "e": 1.18
+    },
+    {
+     "w": "ships",
+     "s": 1.21,
+     "e": 1.37
+    },
+    {
+     "w": "coastal",
+     "s": 1.38,
+     "e": 1.7
+    },
+    {
+     "w": "ki",
+     "s": 1.73,
+     "e": 1.89
+    },
+    {
+     "w": "raaleni",
+     "s": 1.9,
+     "e": 2.38
+    },
+    {
+     "w": "time",
+     "s": 2.42,
+     "e": 2.74
+    },
+    {
+     "w": "lo,",
+     "s": 2.76,
+     "e": 3.02
+    },
+    {
+     "w": "oka",
+     "s": 3.5,
+     "e": 3.84
+    },
+    {
+     "w": "sand",
+     "s": 3.87,
+     "e": 4.04
+    },
+    {
+     "w": "island",
+     "s": 4.06,
+     "e": 4.4
+    },
+    {
+     "w": "mottam",
+     "s": 4.43,
+     "e": 4.77
+    },
+    {
+     "w": "port",
+     "s": 4.8,
+     "e": 4.97
+    },
+    {
+     "w": "ni",
+     "s": 4.98,
+     "e": 5.15
+    },
+    {
+     "w": "kaapadindi!",
+     "s": 5.17,
+     "e": 5.95
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 6.62,
+   "end": 12.0,
+   "duration": 5.38,
+   "text": "Idi Kakinada Port story — colonial trade nunchi modern deep-water hub varaku ela maarindi?",
+   "phrases": [
+    {
+     "text": "Idi Kakinada Port story —",
+     "start": 6.62,
+     "end": 8.08
+    },
+    {
+     "text": "colonial trade nunchi",
+     "start": 8.72,
+     "end": 9.78
+    },
+    {
+     "text": "modern deep-water hub varaku",
+     "start": 9.78,
+     "end": 11.15
+    },
+    {
+     "text": "ela maarindi?",
+     "start": 11.15,
+     "end": 12.0
+    }
+   ],
+   "words": [
+    {
+     "w": "Idi",
+     "s": 6.62,
+     "e": 6.87
+    },
+    {
+     "w": "Kakinada",
+     "s": 6.9,
+     "e": 7.4
+    },
+    {
+     "w": "Port",
+     "s": 7.45,
+     "e": 7.57
+    },
+    {
+     "w": "story",
+     "s": 7.58,
+     "e": 7.84
+    },
+    {
+     "w": "—",
+     "s": 7.86,
+     "e": 8.06
+    },
+    {
+     "w": "colonial",
+     "s": 8.72,
+     "e": 9.14
+    },
+    {
+     "w": "trade",
+     "s": 9.18,
+     "e": 9.45
+    },
+    {
+     "w": "nunchi",
+     "s": 9.48,
+     "e": 9.76
+    },
+    {
+     "w": "modern",
+     "s": 9.78,
+     "e": 10.06
+    },
+    {
+     "w": "deep-water",
+     "s": 10.09,
+     "e": 10.51
+    },
+    {
+     "w": "hub",
+     "s": 10.54,
+     "e": 10.68
+    },
+    {
+     "w": "varaku",
+     "s": 10.69,
+     "e": 11.11
+    },
+    {
+     "w": "ela",
+     "s": 11.15,
+     "e": 11.43
+    },
+    {
+     "w": "maarindi?",
+     "s": 11.45,
+     "e": 11.96
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 12.84,
+   "end": 20.68,
+   "duration": 7.84,
+   "text": "1805 lo British time lo deenni Cocanada anevaru. Godavari delta rice, cotton anni ikkada nunche export ayyevi.",
+   "phrases": [
+    {
+     "text": "1805 lo British time lo",
+     "start": 12.84,
+     "end": 14.42
+    },
+    {
+     "text": "deenni Cocanada anevaru.",
+     "start": 14.42,
+     "end": 16.1
+    },
+    {
+     "text": "Godavari delta rice, cotton",
+     "start": 16.86,
+     "end": 18.68
+    },
+    {
+     "text": "anni ikkada nunche",
+     "start": 18.68,
+     "end": 19.89
+    },
+    {
+     "text": "export ayyevi.",
+     "start": 19.89,
+     "end": 20.68
+    }
+   ],
+   "words": [
+    {
+     "w": "1805",
+     "s": 12.84,
+     "e": 13.42
+    },
+    {
+     "w": "lo",
+     "s": 13.47,
+     "e": 13.62
+    },
+    {
+     "w": "British",
+     "s": 13.63,
+     "e": 13.92
+    },
+    {
+     "w": "time",
+     "s": 13.95,
+     "e": 14.24
+    },
+    {
+     "w": "lo",
+     "s": 14.26,
+     "e": 14.41
+    },
+    {
+     "w": "deenni",
+     "s": 14.42,
+     "e": 14.71
+    },
+    {
+     "w": "Cocanada",
+     "s": 14.74,
+     "e": 15.32
+    },
+    {
+     "w": "anevaru.",
+     "s": 15.37,
+     "e": 16.04
+    },
+    {
+     "w": "Godavari",
+     "s": 16.86,
+     "e": 17.49
+    },
+    {
+     "w": "delta",
+     "s": 17.55,
+     "e": 17.86
+    },
+    {
+     "w": "rice,",
+     "s": 17.89,
+     "e": 18.3
+    },
+    {
+     "w": "cotton",
+     "s": 18.34,
+     "e": 18.66
+    },
+    {
+     "w": "anni",
+     "s": 18.68,
+     "e": 19.0
+    },
+    {
+     "w": "ikkada",
+     "s": 19.03,
+     "e": 19.5
+    },
+    {
+     "w": "nunche",
+     "s": 19.54,
+     "e": 19.86
+    },
+    {
+     "w": "export",
+     "s": 19.89,
+     "e": 20.21
+    },
+    {
+     "w": "ayyevi.",
+     "s": 20.23,
+     "e": 20.64
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 21.76,
+   "end": 29.92,
+   "duration": 8.16,
+   "text": "Enduku ee place special? Bayata 23 kilometer-la Hope Island natural wall laaga cyclones nunchi bay ni protect chestundi.",
+   "phrases": [
+    {
+     "text": "Enduku ee place special?",
+     "start": 21.76,
+     "end": 22.84
+    },
+    {
+     "text": "Bayata 23 kilometer-la",
+     "start": 23.42,
+     "end": 25.25
+    },
+    {
+     "text": "Hope Island natural wall laaga",
+     "start": 25.25,
+     "end": 26.91
+    },
+    {
+     "text": "cyclones nunchi",
+     "start": 26.91,
+     "end": 27.74
+    },
+    {
+     "text": "bay ni protect chestundi.",
+     "start": 28.06,
+     "end": 29.92
+    }
+   ],
+   "words": [
+    {
+     "w": "Enduku",
+     "s": 21.76,
+     "e": 22.11
+    },
+    {
+     "w": "ee",
+     "s": 22.14,
+     "e": 22.25
+    },
+    {
+     "w": "place",
+     "s": 22.26,
+     "e": 22.49
+    },
+    {
+     "w": "special?",
+     "s": 22.51,
+     "e": 22.81
+    },
+    {
+     "w": "Bayata",
+     "s": 23.42,
+     "e": 23.73
+    },
+    {
+     "w": "23",
+     "s": 23.75,
+     "e": 24.36
+    },
+    {
+     "w": "kilometer-la",
+     "s": 24.42,
+     "e": 25.18
+    },
+    {
+     "w": "Hope",
+     "s": 25.25,
+     "e": 25.55
+    },
+    {
+     "w": "Island",
+     "s": 25.58,
+     "e": 25.89
+    },
+    {
+     "w": "natural",
+     "s": 25.91,
+     "e": 26.37
+    },
+    {
+     "w": "wall",
+     "s": 26.41,
+     "e": 26.56
+    },
+    {
+     "w": "laaga",
+     "s": 26.58,
+     "e": 26.88
+    },
+    {
+     "w": "cyclones",
+     "s": 26.91,
+     "e": 27.37
+    },
+    {
+     "w": "nunchi",
+     "s": 27.41,
+     "e": 27.71
+    },
+    {
+     "w": "bay",
+     "s": 28.06,
+     "e": 28.29
+    },
+    {
+     "w": "ni",
+     "s": 28.3,
+     "e": 28.53
+    },
+    {
+     "w": "protect",
+     "s": 28.55,
+     "e": 29.0
+    },
+    {
+     "w": "chestundi.",
+     "s": 29.04,
+     "e": 29.85
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 30.86,
+   "end": 39.24,
+   "duration": 8.38,
+   "text": "Kaani ships ki daari chupinchadaniki 1866 lo Vakalapudi Lighthouse build chesaru — oil lamp tho start ayyi, coastal beacon la nilichindi.",
+   "phrases": [
+    {
+     "text": "Kaani ships ki daari",
+     "start": 30.86,
+     "end": 31.91
+    },
+    {
+     "text": "chupinchadaniki 1866 lo",
+     "start": 31.91,
+     "end": 34.02
+    },
+    {
+     "text": "Vakalapudi Lighthouse build chesaru —",
+     "start": 34.44,
+     "end": 35.98
+    },
+    {
+     "text": "oil lamp tho start ayyi,",
+     "start": 36.46,
+     "end": 37.68
+    },
+    {
+     "text": "coastal beacon la nilichindi.",
+     "start": 37.98,
+     "end": 39.24
+    }
+   ],
+   "words": [
+    {
+     "w": "Kaani",
+     "s": 30.86,
+     "e": 31.18
+    },
+    {
+     "w": "ships",
+     "s": 31.21,
+     "e": 31.37
+    },
+    {
+     "w": "ki",
+     "s": 31.39,
+     "e": 31.55
+    },
+    {
+     "w": "daari",
+     "s": 31.56,
+     "e": 31.89
+    },
+    {
+     "w": "chupinchadaniki",
+     "s": 31.91,
+     "e": 32.88
+    },
+    {
+     "w": "1866",
+     "s": 32.97,
+     "e": 33.77
+    },
+    {
+     "w": "lo",
+     "s": 33.84,
+     "e": 34.01
+    },
+    {
+     "w": "Vakalapudi",
+     "s": 34.44,
+     "e": 34.96
+    },
+    {
+     "w": "Lighthouse",
+     "s": 35.01,
+     "e": 35.32
+    },
+    {
+     "w": "build",
+     "s": 35.35,
+     "e": 35.45
+    },
+    {
+     "w": "chesaru",
+     "s": 35.46,
+     "e": 35.77
+    },
+    {
+     "w": "—",
+     "s": 35.8,
+     "e": 35.97
+    },
+    {
+     "w": "oil",
+     "s": 36.46,
+     "e": 36.66
+    },
+    {
+     "w": "lamp",
+     "s": 36.68,
+     "e": 36.88
+    },
+    {
+     "w": "tho",
+     "s": 36.9,
+     "e": 37.1
+    },
+    {
+     "w": "start",
+     "s": 37.11,
+     "e": 37.31
+    },
+    {
+     "w": "ayyi,",
+     "s": 37.33,
+     "e": 37.65
+    },
+    {
+     "w": "coastal",
+     "s": 37.98,
+     "e": 38.22
+    },
+    {
+     "w": "beacon",
+     "s": 38.24,
+     "e": 38.48
+    },
+    {
+     "w": "la",
+     "s": 38.51,
+     "e": 38.63
+    },
+    {
+     "w": "nilichindi.",
+     "s": 38.64,
+     "e": 39.19
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 40.36,
+   "end": 44.3,
+   "duration": 3.94,
+   "text": "Oka problem undedi! Shallow water valla pedda ships shore ki raalekapoyevi.",
+   "phrases": [
+    {
+     "text": "Oka problem undedi!",
+     "start": 40.36,
+     "end": 41.04
+    },
+    {
+     "text": "Shallow water valla",
+     "start": 41.56,
+     "end": 42.49
+    },
+    {
+     "text": "pedda ships shore ki raalekapoyevi.",
+     "start": 42.49,
+     "end": 44.3
+    }
+   ],
+   "words": [
+    {
+     "w": "Oka",
+     "s": 40.36,
+     "e": 40.52
+    },
+    {
+     "w": "problem",
+     "s": 40.54,
+     "e": 40.7
+    },
+    {
+     "w": "undedi!",
+     "s": 40.72,
+     "e": 41.01
+    },
+    {
+     "w": "Shallow",
+     "s": 41.56,
+     "e": 41.85
+    },
+    {
+     "w": "water",
+     "s": 41.87,
+     "e": 42.16
+    },
+    {
+     "w": "valla",
+     "s": 42.18,
+     "e": 42.47
+    },
+    {
+     "w": "pedda",
+     "s": 42.49,
+     "e": 42.78
+    },
+    {
+     "w": "ships",
+     "s": 42.81,
+     "e": 42.95
+    },
+    {
+     "w": "shore",
+     "s": 42.96,
+     "e": 43.25
+    },
+    {
+     "w": "ki",
+     "s": 43.27,
+     "e": 43.42
+    },
+    {
+     "w": "raalekapoyevi.",
+     "s": 43.43,
+     "e": 44.23
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 44.76,
+   "end": 50.74,
+   "duration": 5.98,
+   "text": "Anduke idi Anchorage Port ga nadichindi — ships dooram ga aagithe, chinna wooden boats cargo ni moyalsi vachedi.",
+   "phrases": [
+    {
+     "text": "Anduke idi",
+     "start": 44.76,
+     "end": 45.35
+    },
+    {
+     "text": "Anchorage Port ga nadichindi —",
+     "start": 45.35,
+     "end": 46.72
+    },
+    {
+     "text": "ships dooram ga aagithe,",
+     "start": 47.18,
+     "end": 48.46
+    },
+    {
+     "text": "chinna wooden boats",
+     "start": 48.46,
+     "end": 49.3
+    },
+    {
+     "text": "cargo ni moyalsi vachedi.",
+     "start": 49.3,
+     "end": 50.74
+    }
+   ],
+   "words": [
+    {
+     "w": "Anduke",
+     "s": 44.76,
+     "e": 45.09
+    },
+    {
+     "w": "idi",
+     "s": 45.11,
+     "e": 45.33
+    },
+    {
+     "w": "Anchorage",
+     "s": 45.35,
+     "e": 45.78
+    },
+    {
+     "w": "Port",
+     "s": 45.82,
+     "e": 45.93
+    },
+    {
+     "w": "ga",
+     "s": 45.94,
+     "e": 46.05
+    },
+    {
+     "w": "nadichindi",
+     "s": 46.06,
+     "e": 46.49
+    },
+    {
+     "w": "—",
+     "s": 46.53,
+     "e": 46.7
+    },
+    {
+     "w": "ships",
+     "s": 47.18,
+     "e": 47.33
+    },
+    {
+     "w": "dooram",
+     "s": 47.35,
+     "e": 47.66
+    },
+    {
+     "w": "ga",
+     "s": 47.68,
+     "e": 47.84
+    },
+    {
+     "w": "aagithe,",
+     "s": 47.85,
+     "e": 48.41
+    },
+    {
+     "w": "chinna",
+     "s": 48.46,
+     "e": 48.77
+    },
+    {
+     "w": "wooden",
+     "s": 48.79,
+     "e": 49.1
+    },
+    {
+     "w": "boats",
+     "s": 49.13,
+     "e": 49.28
+    },
+    {
+     "w": "cargo",
+     "s": 49.3,
+     "e": 49.6
+    },
+    {
+     "w": "ni",
+     "s": 49.63,
+     "e": 49.79
+    },
+    {
+     "w": "moyalsi",
+     "s": 49.8,
+     "e": 50.11
+    },
+    {
+     "w": "vachedi.",
+     "s": 50.14,
+     "e": 50.69
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 51.64,
+   "end": 53.82,
+   "duration": 2.18,
+   "text": "Mari Kakinada modern hub ga ela maarindi?",
+   "phrases": [
+    {
+     "text": "Mari Kakinada modern hub ga",
+     "start": 51.64,
+     "end": 53.04
+    },
+    {
+     "text": "ela maarindi?",
+     "start": 53.04,
+     "end": 53.82
+    }
+   ],
+   "words": [
+    {
+     "w": "Mari",
+     "s": 51.64,
+     "e": 51.9
+    },
+    {
+     "w": "Kakinada",
+     "s": 51.92,
+     "e": 52.43
+    },
+    {
+     "w": "modern",
+     "s": 52.48,
+     "e": 52.74
+    },
+    {
+     "w": "hub",
+     "s": 52.76,
+     "e": 52.89
+    },
+    {
+     "w": "ga",
+     "s": 52.9,
+     "e": 53.03
+    },
+    {
+     "w": "ela",
+     "s": 53.04,
+     "e": 53.29
+    },
+    {
+     "w": "maarindi?",
+     "s": 53.32,
+     "e": 53.78
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 54.36,
+   "end": 61.64,
+   "duration": 7.28,
+   "text": "1997 lo Kakinada Deep Water Port open chesaru, 1999 lo privatize ayyi fast ga expand ayyindi.",
+   "phrases": [
+    {
+     "text": "1997 lo Kakinada",
+     "start": 54.36,
+     "end": 56.15
+    },
+    {
+     "text": "Deep Water Port",
+     "start": 56.15,
+     "end": 56.81
+    },
+    {
+     "text": "open chesaru,",
+     "start": 56.81,
+     "end": 57.72
+    },
+    {
+     "text": "1999 lo privatize ayyi",
+     "start": 58.28,
+     "end": 60.16
+    },
+    {
+     "text": "fast ga expand ayyindi.",
+     "start": 60.54,
+     "end": 61.64
+    }
+   ],
+   "words": [
+    {
+     "w": "1997",
+     "s": 54.36,
+     "e": 55.26
+    },
+    {
+     "w": "lo",
+     "s": 55.34,
+     "e": 55.49
+    },
+    {
+     "w": "Kakinada",
+     "s": 55.5,
+     "e": 56.1
+    },
+    {
+     "w": "Deep",
+     "s": 56.15,
+     "e": 56.3
+    },
+    {
+     "w": "Water",
+     "s": 56.32,
+     "e": 56.62
+    },
+    {
+     "w": "Port",
+     "s": 56.64,
+     "e": 56.79
+    },
+    {
+     "w": "open",
+     "s": 56.81,
+     "e": 57.11
+    },
+    {
+     "w": "chesaru,",
+     "s": 57.13,
+     "e": 57.67
+    },
+    {
+     "w": "1999",
+     "s": 58.28,
+     "e": 59.14
+    },
+    {
+     "w": "lo",
+     "s": 59.22,
+     "e": 59.36
+    },
+    {
+     "w": "privatize",
+     "s": 59.38,
+     "e": 59.95
+    },
+    {
+     "w": "ayyi",
+     "s": 60.0,
+     "e": 60.15
+    },
+    {
+     "w": "fast",
+     "s": 60.54,
+     "e": 60.69
+    },
+    {
+     "w": "ga",
+     "s": 60.71,
+     "e": 60.86
+    },
+    {
+     "w": "expand",
+     "s": 60.87,
+     "e": 61.18
+    },
+    {
+     "w": "ayyindi.",
+     "s": 61.21,
+     "e": 61.61
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 62.28,
+   "end": 67.92,
+   "duration": 5.64,
+   "text": "Ippudu 12 meter-la deep channel lo 50,000 ton-la ships direct ga dock avtunnayi!",
+   "phrases": [
+    {
+     "text": "Ippudu 12 meter-la",
+     "start": 62.28,
+     "end": 63.99
+    },
+    {
+     "text": "deep channel lo",
+     "start": 63.99,
+     "end": 64.84
+    },
+    {
+     "text": "50,000 ton-la ships",
+     "start": 65.14,
+     "end": 66.47
+    },
+    {
+     "text": "direct ga dock avtunnayi!",
+     "start": 66.47,
+     "end": 67.92
+    }
+   ],
+   "words": [
+    {
+     "w": "Ippudu",
+     "s": 62.28,
+     "e": 62.87
+    },
+    {
+     "w": "12",
+     "s": 62.92,
+     "e": 63.31
+    },
+    {
+     "w": "meter-la",
+     "s": 63.35,
+     "e": 63.94
+    },
+    {
+     "w": "deep",
+     "s": 63.99,
+     "e": 64.18
+    },
+    {
+     "w": "channel",
+     "s": 64.2,
+     "e": 64.59
+    },
+    {
+     "w": "lo",
+     "s": 64.63,
+     "e": 64.82
+    },
+    {
+     "w": "50,000",
+     "s": 65.14,
+     "e": 65.84
+    },
+    {
+     "w": "ton-la",
+     "s": 65.9,
+     "e": 66.25
+    },
+    {
+     "w": "ships",
+     "s": 66.28,
+     "e": 66.46
+    },
+    {
+     "w": "direct",
+     "s": 66.47,
+     "e": 66.82
+    },
+    {
+     "w": "ga",
+     "s": 66.85,
+     "e": 67.03
+    },
+    {
+     "w": "dock",
+     "s": 67.04,
+     "e": 67.22
+    },
+    {
+     "w": "avtunnayi!",
+     "s": 67.23,
+     "e": 67.87
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 68.92,
+   "end": 77.35,
+   "duration": 8.43,
+   "text": "1866 Vakalapudi lighthouse velugu nunchi, ivvala rice, fertilizers, coal export chese Andhra Pradesh pride — Kakinada Port!",
+   "phrases": [
+    {
+     "text": "1866 Vakalapudi",
+     "start": 68.92,
+     "end": 70.37
+    },
+    {
+     "text": "lighthouse velugu nunchi,",
+     "start": 70.37,
+     "end": 71.62
+    },
+    {
+     "text": "ivvala rice, fertilizers, coal",
+     "start": 72.0,
+     "end": 74.09
+    },
+    {
+     "text": "export chese Andhra Pradesh pride —",
+     "start": 74.09,
+     "end": 76.26
+    },
+    {
+     "text": "Kakinada Port!",
+     "start": 76.64,
+     "end": 77.35
+    }
+   ],
+   "words": [
+    {
+     "w": "1866",
+     "s": 68.92,
+     "e": 69.59
+    },
+    {
+     "w": "Vakalapudi",
+     "s": 69.65,
+     "e": 70.31
+    },
+    {
+     "w": "lighthouse",
+     "s": 70.37,
+     "e": 70.77
+    },
+    {
+     "w": "velugu",
+     "s": 70.81,
+     "e": 71.21
+    },
+    {
+     "w": "nunchi,",
+     "s": 71.24,
+     "e": 71.59
+    },
+    {
+     "w": "ivvala",
+     "s": 72.0,
+     "e": 72.52
+    },
+    {
+     "w": "rice,",
+     "s": 72.56,
+     "e": 73.01
+    },
+    {
+     "w": "fertilizers,",
+     "s": 73.05,
+     "e": 73.84
+    },
+    {
+     "w": "coal",
+     "s": 73.91,
+     "e": 74.08
+    },
+    {
+     "w": "export",
+     "s": 74.09,
+     "e": 74.44
+    },
+    {
+     "w": "chese",
+     "s": 74.47,
+     "e": 74.81
+    },
+    {
+     "w": "Andhra",
+     "s": 74.84,
+     "e": 75.18
+    },
+    {
+     "w": "Pradesh",
+     "s": 75.21,
+     "e": 75.56
+    },
+    {
+     "w": "pride",
+     "s": 75.59,
+     "e": 75.93
+    },
+    {
+     "w": "—",
+     "s": 75.96,
+     "e": 76.24
+    },
+    {
+     "w": "Kakinada",
+     "s": 76.64,
+     "e": 77.11
+    },
+    {
+     "w": "Port!",
+     "s": 77.15,
+     "e": 77.33
+    }
+   ]
+  }
+ ]
+}

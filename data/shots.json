@@ -1,0 +1,1199 @@
+[
+ {
+  "id": "S01",
+  "line": 1,
+  "start": 0.0,
+  "end": 3.5,
+  "dur": 3.5,
+  "type": "WIDE",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    1750,
+    18,
+    -60
+   ],
+   "to": [
+    1665,
+    34,
+    -88
+   ],
+   "target_from": [
+    1500,
+    8,
+    -200
+   ],
+   "target_to": [
+    1470,
+    6,
+    -205
+   ],
+   "fov": 44,
+   "move": "dolly in + crane up (softBack)",
+   "hold": 0
+  },
+  "on_screen": "Open Bay of Bengal, big swell; 1805 sailing ship (sails set) riding offshore; coast + spit faint in haze",
+  "proves": "big ships stay out at sea - they cannot come close to the coast",
+  "labels": [
+   {
+    "text": "Bay of Bengal",
+    "kind": "label",
+    "anchor": "sea_ahead",
+    "t": 0.3
+   }
+  ],
+  "beats": [
+   0.0,
+   0.3,
+   1.9,
+   3.0
+  ],
+  "transition_in": "none (frame 0 = hook)",
+  "location": "open_sea",
+  "section": null
+ },
+ {
+  "id": "S02",
+  "line": 1,
+  "start": 3.5,
+  "end": 6.62,
+  "dur": 3.12,
+  "type": "WIDE",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    1650,
+    60,
+    -150
+   ],
+   "to": [
+    1500,
+    900,
+    600
+   ],
+   "target_from": [
+    900,
+    0,
+    -200
+   ],
+   "target_to": [
+    380,
+    0,
+    -200
+   ],
+   "fov": 46,
+   "move": "crane up + pull back reveal (softBack)",
+   "hold": 0
+  },
+  "on_screen": "Reveal: long thin Hope Island spit between the open sea and the calm bay, Cocanada port behind it",
+  "proves": "one sand island shields the whole port",
+  "labels": [
+   {
+    "text": "(spit outline pulse, no text)",
+    "kind": "fx",
+    "anchor": "island_mid",
+    "t": 4.43
+   }
+  ],
+  "beats": [
+   3.5,
+   4.43,
+   5.4,
+   6.2
+  ],
+  "transition_in": "hard cut on \"oka sand island\"",
+  "location": "aerial",
+  "section": null
+ },
+ {
+  "id": "S03",
+  "line": 2,
+  "start": 6.62,
+  "end": 8.72,
+  "dur": 2.1,
+  "type": "MEDIUM",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    300,
+    30,
+    180
+   ],
+   "to": [
+    230,
+    24,
+    120
+   ],
+   "target_from": [
+    0,
+    5,
+    0
+   ],
+   "target_to": [
+    0,
+    5,
+    0
+   ],
+   "fov": 40,
+   "move": "slow dolly in",
+   "hold": 0
+  },
+  "on_screen": "Cocanada jetty, godowns, country boats, anchored ships beyond",
+  "proves": "this is the port the story is about",
+  "labels": [
+   {
+    "text": "KAKINADA PORT",
+    "kind": "title",
+    "zone": "label zone top",
+    "t": 6.7
+   }
+  ],
+  "beats": [
+   6.62,
+   6.7,
+   7.7
+  ],
+  "transition_in": "zoom-through (map -> scene)",
+  "location": "quay",
+  "section": null
+ },
+ {
+  "id": "S04",
+  "line": 2,
+  "start": 8.72,
+  "end": 12.84,
+  "dur": 4.12,
+  "type": "WIDE",
+  "era": "1805->1997",
+  "cam": {
+   "from_": [
+    1300,
+    650,
+    900
+   ],
+   "to": [
+    1100,
+    650,
+    1150
+   ],
+   "target_from": [
+    300,
+    0,
+    -150
+   ],
+   "target_to": [
+    300,
+    0,
+    -150
+   ],
+   "fov": 44,
+   "move": "slow orbit (8 deg/s)",
+   "hold": 0
+  },
+  "on_screen": "Same aerial; props sweep from 1805 jetty to 1997 wharf + cranes + bulk carrier (time dissolve on \"modern deep-water hub\")",
+  "proves": "the same place changed from colonial trade to a modern hub",
+  "labels": [
+   {
+    "text": "colonial  ->  modern",
+    "kind": "label",
+    "anchor": "quay",
+    "t": 8.8
+   }
+  ],
+  "beats": [
+   8.72,
+   9.78,
+   10.6,
+   11.15
+  ],
+  "transition_in": "whip pan",
+  "location": "aerial",
+  "section": null
+ },
+ {
+  "id": "S05",
+  "line": 3,
+  "start": 12.84,
+  "end": 16.86,
+  "dur": 4.02,
+  "type": "WIDE->MEDIUM",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    260,
+    22,
+    90
+   ],
+   "to": [
+    150,
+    14,
+    50
+   ],
+   "target_from": [
+    0,
+    4,
+    0
+   ],
+   "target_to": [
+    0,
+    4,
+    0
+   ],
+   "fov": 40,
+   "move": "dolly in (softBack)",
+   "hold": 0
+  },
+  "on_screen": "Back to 1805: Cocanada jetty + godowns + houses; officer small on the jetty",
+  "proves": "in 1805 the British called it Cocanada",
+  "labels": [
+   {
+    "text": "1805",
+    "kind": "stamp",
+    "zone": "label zone upper-left",
+    "t": 12.9
+   },
+   {
+    "text": "COCANADA",
+    "sub": "1805 · British era",
+    "kind": "label",
+    "anchor": "godowns",
+    "t": 14.42
+   }
+  ],
+  "beats": [
+   12.84,
+   12.9,
+   14.42,
+   15.5
+  ],
+  "transition_in": "time dissolve (1997 -> 1805) + 1805 stamp",
+  "location": "quay",
+  "section": null
+ },
+ {
+  "id": "S06",
+  "line": 3,
+  "start": 16.86,
+  "end": 19.89,
+  "dur": 3.03,
+  "type": "MEDIUM",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    24,
+    4.2,
+    16
+   ],
+   "to": [
+    21,
+    4.0,
+    13
+   ],
+   "target_from": [
+    9.5,
+    2.7,
+    -0.5
+   ],
+   "target_to": [
+    10,
+    2.7,
+    -1
+   ],
+   "fov": 40,
+   "move": "gentle push (people ~19% of frame height)",
+   "hold": 0
+  },
+  "on_screen": "On the jetty: officer points at rice sacks + cotton bales; boatman carries a sack to a country boat (filmed from his left)",
+  "proves": "rice and cotton from the Godavari delta were shipped from here",
+  "labels": [
+   {
+    "text": "rice · cotton",
+    "kind": "label",
+    "anchor": "jetty_cargo",
+    "t": 17.2
+   }
+  ],
+  "beats": [
+   16.86,
+   17.2,
+   18.0,
+   18.7
+  ],
+  "transition_in": "hard cut",
+  "location": "quay",
+  "section": null
+ },
+ {
+  "id": "S07",
+  "line": "3-4",
+  "start": 19.89,
+  "end": 23.42,
+  "dur": 3.53,
+  "type": "MEDIUM",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    50,
+    12,
+    40
+   ],
+   "to": [
+    95,
+    10,
+    22
+   ],
+   "target_from": [
+    30,
+    0.5,
+    5
+   ],
+   "target_to": [
+    800,
+    2,
+    -300
+   ],
+   "fov": 40,
+   "move": "follow the loaded boat, then pan east to the horizon spit on the question",
+   "hold": 0.5
+  },
+  "on_screen": "Loaded country boat rows away from the jetty toward the ships; on \"Enduku ee place special?\" camera turns to the spit on the horizon",
+  "proves": "cargo leaves Cocanada by sea -> why here?",
+  "labels": [],
+  "beats": [
+   19.89,
+   20.8,
+   21.76,
+   22.6
+  ],
+  "transition_in": "hard cut on \"export ayyevi\"",
+  "location": "bay",
+  "section": null
+ },
+ {
+  "id": "S08",
+  "line": 4,
+  "start": 23.42,
+  "end": 28.06,
+  "dur": 4.64,
+  "type": "WIDE (map)",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    430,
+    4300,
+    0
+   ],
+   "to": [
+    430,
+    3800,
+    -40
+   ],
+   "target_from": [
+    430,
+    0,
+    0
+   ],
+   "target_to": [
+    430,
+    0,
+    -40
+   ],
+   "fov": 34,
+   "move": "top-down slow push",
+   "hold": 0
+  },
+  "on_screen": "Top-down bay map: measuring line draws along Hope Island; storm arrows from the east hit the spit and stop",
+  "proves": "Hope Island is a ~23 km natural wall against cyclones",
+  "labels": [
+   {
+    "text": "Hope Island",
+    "sub": "~23 km long",
+    "kind": "label",
+    "anchor": "island_mid",
+    "t": 25.25
+   },
+   {
+    "text": "(cyclone arrows)",
+    "kind": "fx",
+    "anchor": "open_sea",
+    "t": 26.91
+   }
+  ],
+  "beats": [
+   23.42,
+   24.0,
+   25.25,
+   26.91,
+   27.6
+  ],
+  "transition_in": "zoom-through (scene -> map)",
+  "location": "map",
+  "section": null
+ },
+ {
+  "id": "S09",
+  "line": 4,
+  "start": 28.06,
+  "end": 30.86,
+  "dur": 2.8,
+  "type": "WIDE",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    600,
+    22,
+    180
+   ],
+   "to": [
+    640,
+    24,
+    150
+   ],
+   "target_from": [
+    830,
+    1,
+    140
+   ],
+   "target_to": [
+    830,
+    1,
+    120
+   ],
+   "fov": 42,
+   "move": "slow truck right",
+   "hold": 0
+  },
+  "on_screen": "From inside the bay: calm water in front, spit across the frame, rough surf breaking on the far side",
+  "proves": "the bay behind the spit stays calm",
+  "labels": [],
+  "beats": [
+   28.06,
+   29.0,
+   30.0
+  ],
+  "transition_in": "zoom-through (map -> scene)",
+  "location": "bay",
+  "section": null
+ },
+ {
+  "id": "S10",
+  "line": 5,
+  "start": 30.86,
+  "end": 34.44,
+  "dur": 3.58,
+  "type": "WIDE",
+  "era": 1866,
+  "cam": {
+   "from_": [
+    150,
+    24,
+    -1235
+   ],
+   "to": [
+    80,
+    20,
+    -1215
+   ],
+   "target_from": [
+    -130,
+    12,
+    -1150
+   ],
+   "target_to": [
+    -130,
+    12,
+    -1150
+   ],
+   "fov": 40,
+   "move": "slow dolly in",
+   "hold": 0
+  },
+  "on_screen": "Dusk. Ship approaches the dark coast; on \"1866\" the beacon springs up on the shore",
+  "proves": "ships needed a guide at night",
+  "labels": [
+   {
+    "text": "1866",
+    "kind": "stamp",
+    "zone": "label zone upper-left",
+    "t": 31.95
+   }
+  ],
+  "beats": [
+   30.86,
+   31.95,
+   32.9,
+   33.8
+  ],
+  "transition_in": "time dissolve (1805 -> 1866 dusk)",
+  "location": "lighthouse",
+  "section": null
+ },
+ {
+  "id": "S11",
+  "line": 5,
+  "start": 34.44,
+  "end": 37.98,
+  "dur": 3.54,
+  "type": "MEDIUM",
+  "era": 1866,
+  "cam": {
+   "from_": [
+    -85,
+    12,
+    -1110
+   ],
+   "to": [
+    -115,
+    12,
+    -1100
+   ],
+   "target_from": [
+    -130,
+    12,
+    -1150
+   ],
+   "target_to": [
+    -130,
+    14,
+    -1150
+   ],
+   "fov": 40,
+   "move": "orbit 120 -> 160 deg (radius 45 m)",
+   "hold": 0
+  },
+  "on_screen": "Beacon on its timber frame; officer with telescope at the base; lamp lights up on \"start ayyi\"",
+  "proves": "Vakalapudi Lighthouse began as a lamp beacon",
+  "labels": [
+   {
+    "text": "Vakalapudi Lighthouse",
+    "sub": "1866",
+    "kind": "label",
+    "anchor": "lighthouse_lamp",
+    "t": 34.5
+   }
+  ],
+  "beats": [
+   34.44,
+   34.5,
+   35.5,
+   36.46,
+   37.3
+  ],
+  "transition_in": "hard cut",
+  "location": "lighthouse",
+  "section": null
+ },
+ {
+  "id": "S12",
+  "line": 5,
+  "start": 37.98,
+  "end": 40.36,
+  "dur": 2.38,
+  "type": "WIDE",
+  "era": 1866,
+  "cam": {
+   "from_": [
+    700,
+    22,
+    -1120
+   ],
+   "to": [
+    640,
+    20,
+    -1060
+   ],
+   "target_from": [
+    -130,
+    15,
+    -1150
+   ],
+   "target_to": [
+    400,
+    6,
+    -1050
+   ],
+   "fov": 42,
+   "move": "hold on the beacon glow, then pan to the ship turning into the bay",
+   "hold": 0.3
+  },
+  "on_screen": "From the sea: beacon glow on the coast, ship rounds the spit tip safely toward the anchorage",
+  "proves": "the beacon guided ships along the coast",
+  "labels": [],
+  "beats": [
+   37.98,
+   39.0,
+   40.0
+  ],
+  "transition_in": "hard cut",
+  "location": "island_tip",
+  "section": null
+ },
+ {
+  "id": "S13",
+  "line": 6,
+  "start": 40.36,
+  "end": 44.76,
+  "dur": 4.4,
+  "type": "WIDE (section)",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    0,
+    0,
+    0
+   ],
+   "target_from": [
+    0,
+    0,
+    0
+   ],
+   "target_to": [
+    0,
+    0,
+    0
+   ],
+   "fov": 36,
+   "move": "side cut-away, slow push",
+   "hold": 0
+  },
+  "on_screen": "SECTION A (anchorage -> quay): sea floor rises toward the shore; depth gauge on the right; ship sails in, keel meets the red shallow band and STOPS short of the shore",
+  "proves": "shallow water stops big ships before the shore",
+  "labels": [
+   {
+    "text": "(depth gauge, no numbers)",
+    "kind": "gauge",
+    "zone": "right edge, label zone",
+    "t": 41.56
+   },
+   {
+    "text": "X",
+    "kind": "fx",
+    "anchor": "shore",
+    "t": 43.4
+   }
+  ],
+  "beats": [
+   40.36,
+   40.4,
+   41.56,
+   42.49,
+   43.4
+  ],
+  "transition_in": "time dissolve (dusk -> day) + 0.3 s impact shake on \"problem\"",
+  "location": "section A",
+  "section": "A"
+ },
+ {
+  "id": "S14",
+  "line": 7,
+  "start": 44.76,
+  "end": 47.18,
+  "dur": 2.42,
+  "type": "WIDE",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    820,
+    240,
+    0
+   ],
+   "to": [
+    790,
+    220,
+    -60
+   ],
+   "target_from": [
+    470,
+    0,
+    -420
+   ],
+   "target_to": [
+    470,
+    0,
+    -420
+   ],
+   "fov": 38,
+   "move": "slow push",
+   "hold": 0
+  },
+  "on_screen": "High aerial: ships anchored far out at the anchorage, jetty far away; dashed distance line draws ship -> jetty",
+  "proves": "so it worked as an anchorage port",
+  "labels": [
+   {
+    "text": "ANCHORAGE PORT",
+    "kind": "label",
+    "anchor": "anchorage",
+    "t": 45.35
+   }
+  ],
+  "beats": [
+   44.76,
+   45.35,
+   46.2
+  ],
+  "transition_in": "zoom-through (section -> map)",
+  "location": "aerial",
+  "section": null
+ },
+ {
+  "id": "S15",
+  "line": 7,
+  "start": 47.18,
+  "end": 51.64,
+  "dur": 4.46,
+  "type": "MEDIUM",
+  "era": 1805,
+  "cam": {
+   "from_": [
+    491,
+    5.5,
+    -390
+   ],
+   "to": [
+    488,
+    6.5,
+    -387
+   ],
+   "target_from": [
+    466,
+    1.5,
+    -413
+   ],
+   "target_to": [
+    300,
+    1,
+    -250
+   ],
+   "fov": 40,
+   "move": "low over water beside the hull: hold on the loading boat, then pan to boats heading for shore",
+   "hold": 0.35
+  },
+  "on_screen": "Country boat alongside an anchored ship; boatman lifts a sack (from his left); several loaded boats row toward the jetty",
+  "proves": "small wooden boats carried the cargo ashore",
+  "labels": [],
+  "beats": [
+   47.18,
+   48.46,
+   49.3,
+   50.5
+  ],
+  "transition_in": "hard cut",
+  "location": "anchorage",
+  "section": null
+ },
+ {
+  "id": "S16",
+  "line": 8,
+  "start": 51.64,
+  "end": 54.36,
+  "dur": 2.72,
+  "type": "WIDE",
+  "era": "1805->1997",
+  "cam": {
+   "from_": [
+    720,
+    240,
+    -20
+   ],
+   "to": [
+    650,
+    230,
+    -40
+   ],
+   "target_from": [
+    150,
+    0,
+    -100
+   ],
+   "target_to": [
+    90,
+    0,
+    -70
+   ],
+   "fov": 44,
+   "move": "push-in",
+   "hold": 0
+  },
+  "on_screen": "Same anchorage aerial; time dissolve to 1997 (wharf, cranes, bulk carrier appear)",
+  "proves": "how did it become modern? (question beat)",
+  "labels": [],
+  "beats": [
+   51.64,
+   52.6,
+   53.04,
+   53.9
+  ],
+  "transition_in": "hard cut; quick push + 2-frame flash on \"ela maarindi?\"",
+  "location": "aerial",
+  "section": null
+ },
+ {
+  "id": "S17",
+  "line": 9,
+  "start": 54.36,
+  "end": 58.28,
+  "dur": 3.92,
+  "type": "WIDE",
+  "era": 1997,
+  "cam": {
+   "from_": [
+    520,
+    260,
+    260
+   ],
+   "to": [
+    430,
+    220,
+    200
+   ],
+   "target_from": [
+    0,
+    0,
+    -60
+   ],
+   "target_to": [
+    0,
+    0,
+    -60
+   ],
+   "fov": 42,
+   "move": "slow dolly in",
+   "hold": 0
+  },
+  "on_screen": "Modern deep-water wharf: cranes and container stacks spring up",
+  "proves": "in 1997 the Deep Water Port opened",
+  "labels": [
+   {
+    "text": "1997",
+    "kind": "stamp",
+    "zone": "label zone upper-left",
+    "t": 54.4
+   },
+   {
+    "text": "Kakinada Deep Water Port",
+    "kind": "label",
+    "anchor": "quay",
+    "t": 56.15
+   }
+  ],
+  "beats": [
+   54.36,
+   54.4,
+   55.3,
+   56.15,
+   57.2
+  ],
+  "transition_in": "time dissolve continues + 1997 stamp",
+  "location": "quay",
+  "section": null
+ },
+ {
+  "id": "S18",
+  "line": 9,
+  "start": 58.28,
+  "end": 62.28,
+  "dur": 4.0,
+  "type": "MEDIUM->WIDE",
+  "era": 1997,
+  "cam": {
+   "from_": [
+    52,
+    5,
+    22
+   ],
+   "to": [
+    82,
+    34,
+    34
+   ],
+   "target_from": [
+    40,
+    4.5,
+    10
+   ],
+   "target_to": [
+    0,
+    8,
+    -80
+   ],
+   "fov": 40,
+   "move": "start on the engineer (~17 m), crane up to reveal the expanding wharf",
+   "hold": 0
+  },
+  "on_screen": "Engineer with clipboard on the wharf, cranes swing; on \"expand\" more stacks + silos pop in",
+  "proves": "privatised in 1999 and expanded fast",
+  "labels": [
+   {
+    "text": "privatised",
+    "sub": "1999",
+    "kind": "label",
+    "anchor": "wharf_crane",
+    "t": 58.4
+   }
+  ],
+  "beats": [
+   58.28,
+   58.4,
+   59.3,
+   60.54,
+   61.5
+  ],
+  "transition_in": "hard cut",
+  "location": "quay",
+  "section": null
+ },
+ {
+  "id": "S19",
+  "line": 10,
+  "start": 62.28,
+  "end": 65.14,
+  "dur": 2.86,
+  "type": "WIDE (section)",
+  "era": 1997,
+  "cam": {
+   "from_": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    0,
+    0,
+    0
+   ],
+   "target_from": [
+    0,
+    0,
+    0
+   ],
+   "target_to": [
+    0,
+    0,
+    0
+   ],
+   "fov": 36,
+   "move": "side cut-away, slow push",
+   "hold": 0
+  },
+  "on_screen": "SECTION B (same style as A, along the channel): channel dredges down, gauge reads 12 m, bulk carrier floats with keel clear",
+  "proves": "a 12 m channel lets big ships in",
+  "labels": [
+   {
+    "text": "~12 m channel",
+    "kind": "gauge",
+    "zone": "right edge, label zone",
+    "t": 63.0
+   },
+   {
+    "text": "12 m",
+    "kind": "stamp",
+    "zone": "label zone upper-left",
+    "t": 63.99
+   }
+  ],
+  "beats": [
+   62.28,
+   63.0,
+   63.99,
+   64.8
+  ],
+  "transition_in": "zoom-through (scene -> section)",
+  "location": "section B",
+  "section": "B"
+ },
+ {
+  "id": "S20",
+  "line": 10,
+  "start": 65.14,
+  "end": 68.92,
+  "dur": 3.78,
+  "type": "WIDE->MEDIUM",
+  "era": 1997,
+  "cam": {
+   "from_": [
+    620,
+    120,
+    -420
+   ],
+   "to": [
+    520,
+    100,
+    -300
+   ],
+   "target_from": [
+    100,
+    6,
+    -300
+   ],
+   "target_to": [
+    68,
+    6,
+    -120
+   ],
+   "fov": 42,
+   "move": "follow the bulk carrier down the buoyed channel to the berth",
+   "hold": 0
+  },
+  "on_screen": "Bulk carrier sails the buoyed channel and berths directly at the wharf (springs to a stop); cranes swing over it",
+  "proves": "50,000-ton ships now dock directly",
+  "labels": [
+   {
+    "text": "50,000",
+    "kind": "stamp",
+    "zone": "label zone upper-left",
+    "t": 65.2
+   },
+   {
+    "text": "up to ~50,000 DWT",
+    "kind": "label",
+    "anchor": "bulk_carrier",
+    "t": 65.6
+   }
+  ],
+  "beats": [
+   65.14,
+   65.6,
+   66.47,
+   67.3,
+   68.3
+  ],
+  "transition_in": "zoom-through (section -> scene)",
+  "location": "channel",
+  "section": null
+ },
+ {
+  "id": "S21",
+  "line": 11,
+  "start": 68.92,
+  "end": 72.0,
+  "dur": 3.08,
+  "type": "WIDE",
+  "era": "1866->1997",
+  "cam": {
+   "from_": [
+    -60,
+    30,
+    -1080
+   ],
+   "to": [
+    -40,
+    40,
+    -1050
+   ],
+   "target_from": [
+    -130,
+    15,
+    -1150
+   ],
+   "target_to": [
+    -130,
+    20,
+    -1150
+   ],
+   "fov": 40,
+   "move": "slow crane up",
+   "hold": 0
+  },
+  "on_screen": "1866 dusk beacon glowing -> dissolves to the masonry tower in daylight",
+  "proves": "the light that guided ships since 1866",
+  "labels": [
+   {
+    "text": "Vakalapudi Lighthouse",
+    "sub": "1866",
+    "kind": "label",
+    "anchor": "lighthouse_lamp",
+    "t": 70.37,
+    "until": 71.25
+   },
+   {
+    "text": "masonry tower 1878–79",
+    "kind": "label",
+    "anchor": "lighthouse_lamp",
+    "t": 71.3
+   }
+  ],
+  "beats": [
+   68.92,
+   69.9,
+   70.37,
+   71.3
+  ],
+  "transition_in": "time dissolve (-> 1866 dusk)",
+  "location": "lighthouse",
+  "section": null
+ },
+ {
+  "id": "S22",
+  "line": 11,
+  "start": 72.0,
+  "end": 77.39,
+  "dur": 5.39,
+  "type": "WIDE",
+  "era": 1997,
+  "cam": {
+   "from_": [
+    60,
+    90,
+    -900
+   ],
+   "to": [
+    700,
+    600,
+    700
+   ],
+   "target_from": [
+    -130,
+    20,
+    -1150
+   ],
+   "target_to": [
+    100,
+    0,
+    -200
+   ],
+   "fov": 44,
+   "move": "hold on the lighthouse, then pull back + crane up over the bay to the port",
+   "hold": 0.22
+  },
+  "on_screen": "Daylight pull-back: lighthouse -> bay -> port; rice, fertilizer and coal piles pop in on the wharf; final title",
+  "proves": "today the port exports rice, fertilizers and coal - Andhra Pradesh's pride",
+  "labels": [
+   {
+    "text": "rice · fertilizers · coal",
+    "kind": "label",
+    "anchor": "cargo_piles",
+    "t": 72.6,
+    "until": 76.55
+   },
+   {
+    "text": "Andhra Pradesh",
+    "kind": "label",
+    "anchor": "town_view",
+    "t": 74.6,
+    "until": 76.55
+   },
+   {
+    "text": "KAKINADA PORT",
+    "kind": "title",
+    "zone": "label zone centre",
+    "t": 76.64
+   }
+  ],
+  "beats": [
+   72.0,
+   72.6,
+   73.4,
+   74.09,
+   75.1,
+   76.64
+  ],
+  "transition_in": "time dissolve (-> 1997 day)",
+  "location": "aerial",
+  "section": null
+ }
+]

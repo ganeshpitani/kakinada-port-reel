@@ -1,0 +1,14 @@
+# never commit videos or render output
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.zip
+renders/
+work/
+review/
+backup_v1/
+node_modules/
+# rendered stills / frames
+*.jpg
+*.jpeg
